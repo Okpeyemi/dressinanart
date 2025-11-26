@@ -18,13 +18,13 @@ export default function Hero() {
             <div className="container mx-auto px-4 h-full relative flex flex-col justify-center items-center">
 
                 {/* Unified Title - Behind Image, Higher up and Smaller */}
-                <h1 className="absolute flex justify-between max-w-6xl z-0 top-[20%] text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter text-gray-900 font-playfair whitespace-nowrap text-center w-full">
+                <h1 className="absolute flex max-sm:flex-col justify-between max-w-6xl px-4 z-0 max-sm:top-[10%] top-[20%] text-3xl xs:text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tighter text-gray-900 font-playfair whitespace-nowrap text-center w-full">
                     <span>Créez Votre</span>
                     <span>Style Unique</span>
                 </h1>
 
                 {/* Center Image - On Top */}
-                <div className="relative z-10 w-[400px] h-[600px] md:w-[500px] md:h-[800px] shrink-0 mt-20">
+                <div className="relative z-10 w-[400px] h-[600px] md:w-[500px] md:h-[800px] shrink-0 max-sm:mt-40 max-md:mt-60 mt-20">
                     <Image
                         src="/landing-page/modele.png"
                         alt="Modèle DressArt"

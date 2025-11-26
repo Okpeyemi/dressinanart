@@ -6,7 +6,7 @@ export const tissusData = [
         titre: 'Soie Premium',
         qualite: 'Haute qualité',
         couleur: 'Bleu Royal',
-        prix: 89.99,
+        prix: 59000,
         width: 1024,
         height: 1024
     },
@@ -16,7 +16,7 @@ export const tissusData = [
         titre: 'Coton Biologique',
         qualite: 'Naturel',
         couleur: 'Blanc Cassé',
-        prix: 45.99,
+        prix: 30000,
         width: 800,
         height: 600
     },
@@ -26,7 +26,7 @@ export const tissusData = [
         titre: 'Lin Français',
         qualite: 'Premium',
         couleur: 'Beige',
-        prix: 67.99,
+        prix: 44500,
         width: 700,
         height: 900
     },
@@ -36,7 +36,7 @@ export const tissusData = [
         titre: 'Velours Rich',
         qualite: 'Luxe',
         couleur: 'Bordeaux',
-        prix: 129.99,
+        prix: 85000,
         width: 800,
         height: 800
     },
@@ -46,7 +46,7 @@ export const tissusData = [
         titre: 'Satin Élégant',
         qualite: 'Haute qualité',
         couleur: 'Noir',
-        prix: 95.99,
+        prix: 63000,
         width: 750,
         height: 850
     },
@@ -56,8 +56,9 @@ export const tissusData = [
         titre: 'Dentelle Fine',
         qualite: 'Artisanal',
         couleur: 'Ivoire',
-        prix: 149.99,
+        prix: 98000,
         width: 900,
         height: 700
     },
 ];
+

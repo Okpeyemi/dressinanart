@@ -7,6 +7,7 @@ import Link from 'next/link';
 import { modelsData } from '@/app/models/data';
 import { tissusData } from '@/app/models/tissus-data';
 import TissuCard from '@/components/models/TissuCard';
+import FabricIcon from '@/components/icons/FabricIcon';
 
 interface TissusClientProps {
     id: string;
@@ -51,7 +52,40 @@ export default function TissusClient({ id }: TissusClientProps) {
 
                     {/* Colonnes tissus (Responsive) */}
                     <div className="col-span-1 lg:col-span-4">
-                        <h2 className="text-2xl font-bold mb-4">Choisissez votre tissu</h2>
+                        <h2 className="text-2xl font-bold mb-6">Choisissez votre tissu</h2>
+
+                        {/* Option "J'ai mon propre tissu" */}
+                        <Link href={`/models/${id}/tissus/own/mesure`}>
+                            <div className="mb-8 p-6 border-2 border-dashed border-gray-300 rounded-3xl hover:border-gray-900 transition-all cursor-pointer group bg-gray-50 hover:bg-gray-100">
+                                <div className="flex items-center justify-between">
+                                    <div className="flex-1">
+                                        <div className="flex items-center gap-2 mb-2">
+                                            <FabricIcon size={24} className="text-gray-900" />
+                                            <h3 className="text-xl font-bold group-hover:text-gray-900">
+                                                J'ai mon propre tissu
+                                            </h3>
+                                        </div>
+                                        <p className="text-gray-600">
+                                            Vous avez déjà votre tissu ? Cliquez ici pour continuer directement avec vos mesures.
+                                        </p>
+                                    </div>
+                                    <div className="ml-4">
+                                        <svg
+                                            className="w-8 h-8 text-gray-400 group-hover:text-gray-900 transition-colors"
+                                            fill="none"
+                                            stroke="currentColor"
+                                            viewBox="0 0 24 24"
+                                        >
+                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                        </Link>
+
+                        <div className="mb-4">
+                            <p className="text-sm text-gray-500">Ou choisissez parmi nos tissus :</p>
+                        </div>
 
                         {/* Vue XL (4 colonnes) */}
                         <div className="hidden xl:flex gap-4 items-start">

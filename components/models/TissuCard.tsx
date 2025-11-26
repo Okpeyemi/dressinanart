@@ -46,7 +46,7 @@ export default function TissuCard({ tissu, modelId }: TissuCardProps) {
                             Couleur: {tissu.couleur}
                         </p>
                         <p className="text-white font-bold text-sm">
-                            {tissu.prix.toFixed(2)} €
+                            {tissu.prix.toLocaleString('fr-FR')} FCFA
                         </p>
                     </div>
                 </div>
@@ -54,7 +54,7 @@ export default function TissuCard({ tissu, modelId }: TissuCardProps) {
                 {/* Badge prix */}
                 <div className="absolute top-3 right-3 backdrop-blur-md bg-white/30 px-2 py-1 rounded-full border border-white/20 z-20">
                     <span className="text-gray-900 font-semibold text-xs">
-                        {tissu.prix.toFixed(0)} €
+                        {tissu.prix.toLocaleString('fr-FR')} FCFA
                     </span>
                 </div>
             </div>
