@@ -2,16 +2,13 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import { useRouter } from 'next/navigation';
 import SearchIcon from '@/components/icons/SearchIcon';
 import ShoppingCartIcon from '@/components/icons/ShoppingCartIcon';
-import ArrowLeftIcon from '@/components/icons/ArrowLeftIcon';
 
 export default function Header() {
     const [isSearchOpen, setIsSearchOpen] = useState(false);
     const [searchQuery, setSearchQuery] = useState('');
     const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-    const router = useRouter();
 
     const handleSearchSubmit = (e: React.FormEvent) => {
         e.preventDefault();
@@ -23,15 +20,8 @@ export default function Header() {
     return (
         <header className="w-full py-4 px-6 bg-background relative z-50">
             <div className="flex items-center justify-between gap-4">
-                {/* Bouton retour + Logo à gauche */}
+                {/* Logo à gauche */}
                 <div className="flex items-center gap-3 z-50">
-                    <button
-                        onClick={() => router.back()}
-                        className="p-2 hover:bg-gray-100 rounded-full transition-colors cursor-pointer"
-                        aria-label="Retour"
-                    >
-                        <ArrowLeftIcon size={24} className="text-gray-700" />
-                    </button>
                     <Link href="/">
                         <h1 className="text-3xl font-bold text-gray-900 cursor-pointer hover:opacity-80 transition-opacity">
                             DressArt

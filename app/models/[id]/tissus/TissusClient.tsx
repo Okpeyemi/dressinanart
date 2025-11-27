@@ -1,9 +1,11 @@
 'use client';
 
 import { use } from 'react';
+import { useRouter } from 'next/navigation';
 import Header from '@/components/models/Header';
 import Image from 'next/image';
 import Link from 'next/link';
+import ArrowLeftIcon from '@/components/icons/ArrowLeftIcon';
 import { modelsData } from '@/app/models/data';
 import { tissusData } from '@/app/models/tissus-data';
 import TissuCard from '@/components/models/TissuCard';
@@ -14,6 +16,7 @@ interface TissusClientProps {
 }
 
 export default function TissusClient({ id }: TissusClientProps) {
+    const router = useRouter();
     const modelId = parseInt(id);
     const model = modelsData.find(m => m.id === modelId);
 
@@ -23,6 +26,17 @@ export default function TissusClient({ id }: TissusClientProps) {
 
     return (
         <div className="min-h-screen relative">
+            {/* Bouton retour */}
+            <div className="fixed top-20 left-6 z-[60]">
+                <button
+                    onClick={() => router.back()}
+                    className="p-2 hover:bg-gray-100 rounded-full transition-colors cursor-pointer bg-white shadow-sm"
+                    aria-label="Retour"
+                >
+                    <ArrowLeftIcon size={24} className="text-gray-700" />
+                </button>
+            </div>
+
             {/* Header fixe */}
             <div className="fixed top-0 left-0 right-0 z-50">
                 <Header />

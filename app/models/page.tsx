@@ -1,10 +1,13 @@
+'use client';
+
+import { useRouter } from 'next/navigation';
 import Header from '@/components/models/Header';
 import ModelCard from '@/components/models/ModelCard';
+import ArrowLeftIcon from '@/components/icons/ArrowLeftIcon';
 import { modelsData } from './data';
 
-export default async function ModelsPage() {
-    // Simulation de chargement
-    await new Promise((resolve) => setTimeout(resolve, 1000));
+export default function ModelsPage() {
+    const router = useRouter();
 
     // Distribution pour 5 colonnes (XL)
     const columns5 = Array.from({ length: 5 }, () => [] as typeof modelsData);
@@ -29,6 +32,17 @@ export default async function ModelsPage() {
 
     return (
         <div className="min-h-screen relative">
+            {/* Bouton retour */}
+            <div className="fixed top-20 left-6 z-[60]">
+                <button
+                    onClick={() => router.back()}
+                    className="p-2 hover:bg-gray-100 rounded-full transition-colors cursor-pointer bg-white shadow-sm"
+                    aria-label="Retour"
+                >
+                    <ArrowLeftIcon size={24} className="text-gray-700" />
+                </button>
+            </div>
+
             {/* Header fixe */}
             <div className="fixed top-0 left-0 right-0 z-50">
                 <Header />
